@@ -257,10 +257,5 @@ VECTOR_SEARCH_K=5
 
 **Vishal**
 Senior Software Engineer | Python Backend & AI/LLM Development
-[GitHub](https://github.com/your-username) • [LinkedIn](https://linkedin.com/in/your-profile)
+[GitHub](https://github.com/VishalFun) • [LinkedIn](https://www.linkedin.com/in/vishal-sharma-b69456178/)
 
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
