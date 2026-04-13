@@ -245,13 +245,6 @@ VECTOR_SEARCH_K=5
 
 > ℹ️ Copy `.env.example` and fill in your values.
 
----
-
-## 📸 Screenshots
-
-> _Add screenshots of the upload UI and Q&A chat interface here_
-
----
 
 ## 🙋‍♂️ Author
 
