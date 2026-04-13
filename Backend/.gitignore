@@ -1,0 +1,135 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ========================
+# Virtual Environments
+# ========================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# FastAPI / Django
+# ========================
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+
+# Django migrations (optional — remove if you want to track them)
+# */migrations/
+
+# Django static/media files
+staticfiles/
+mediafiles/
+media/
+
+# ========================
+# Databases
+# ========================
+*.db
+*.sql
+*.dump
+
+# ========================
+# ChromaDB / Vector Stores
+# ========================
+chroma_db/
+chroma/
+faiss_index/
+*.faiss
+vector_store/
+
+# ========================
+# AI / ML
+# ========================
+models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+ollama_models/
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+log/
+
+# ========================
+# OS & Editor Files
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# Testing & Coverage
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ========================
+# Node (if any frontend)
+# ========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.next/
+dist/
+
+# ========================
+# Docker
+# ========================
+*.env.docker
+
+# ========================
+# Uploads / User Data
+# ========================
+uploads/
+temp/
+tmp/
